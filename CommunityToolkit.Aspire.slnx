@@ -81,6 +81,7 @@
     <Project Path="examples/k6/CommunityToolkit.Aspire.Hosting.k6.ServiceDefaults/CommunityToolkit.Aspire.Hosting.k6.ServiceDefaults.csproj" />
   </Folder>
   <Folder Name="/examples/keycloak-postgres/">
+    <Project Path="examples/keycloak-postgres/CommunityToolkit.Aspire.Hosting.Keycloak.Azure.PostgreSQL.AppHost/CommunityToolkit.Aspire.Hosting.Keycloak.Azure.PostgreSQL.AppHost.csproj" />
     <Project Path="examples\keycloak-postgres\CommunityToolkit.Aspire.Hosting.Keycloak.Extensions.AppHost\CommunityToolkit.Aspire.Hosting.Keycloak.Extensions.AppHost.csproj" />
     <Project Path="examples\keycloak-postgres\CommunityToolkit.Aspire.Hosting.Keycloak.Extensions.Dev\CommunityToolkit.Aspire.Hosting.Keycloak.Extensions.Dev.csproj" />
     <Project Path="examples\keycloak-postgres\CommunityToolkit.Aspire.Hosting.Keycloak.Extensions.Prod\CommunityToolkit.Aspire.Hosting.Keycloak.Extensions.Prod.csproj" />
@@ -344,6 +345,7 @@
     <Project Path="src/CommunityToolkit.Aspire.Sftp/CommunityToolkit.Aspire.Sftp.csproj" />
     <Project Path="src/CommunityToolkit.Aspire.SurrealDb/CommunityToolkit.Aspire.SurrealDb.csproj" />
     <Project Path="src/CommunityToolkit.Aspire.VLLM/CommunityToolkit.Aspire.VLLM.csproj" />
+    <Project Path="src/CommunityToolkit.Aspire.Hosting.Keycloak.Azure.PostgreSQL/CommunityToolkit.Aspire.Hosting.Keycloak.Azure.PostgreSQL.csproj" />
     <Project Path="src\CommunityToolkit.Aspire.Hosting.Keycloak.Extensions\CommunityToolkit.Aspire.Hosting.Keycloak.Extensions.csproj" />
     <Project Path="src\CommunityToolkit.Aspire.Hosting.Umami\CommunityToolkit.Aspire.Hosting.Umami.csproj" />
   </Folder>

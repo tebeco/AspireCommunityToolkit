@@ -52,5 +52,7 @@ Keycloak will be configured with:
 
 ## Notes
 
+For `AddAzurePostgresFlexibleServer`, install the separate [CommunityToolkit.Aspire.Hosting.Keycloak.Azure.PostgreSQL](https://github.com/CommunityToolkit/Aspire/blob/main/src/CommunityToolkit.Aspire.Hosting.Keycloak.Azure.PostgreSQL/README.md) package.
+
 * Extension methods are in the `Aspire.Hosting` namespace for discoverability in AppHost projects.
 * If you add custom resource types, place them under `Aspire.Hosting.ApplicationModel`.
