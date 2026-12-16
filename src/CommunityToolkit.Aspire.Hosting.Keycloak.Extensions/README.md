@@ -3,7 +3,7 @@
 ## Overview
 
 This package provides **Aspire hosting extensions** for integrating **Keycloak** with your AppHost.
-It includes a PostgreSQL integration that works with resources created via `Aspire.Hosting.Postgres.AddPostgres()` and `Aspire.Hosting.Keycloak.AddKeycloak()`, and automatically configures the required environment variables for Keycloak database connectivity.
+Use `WithPostgres` on a Keycloak resource to connect it to a database created with `AddPostgres`. Keycloak waits for the database to be ready.
 
 ---
 
@@ -17,7 +17,7 @@ It includes a PostgreSQL integration that works with resources created via `Aspi
     * `KC_DB_PASSWORD`
 * Supports **XA transactions** via `KC_TRANSACTION_XA_ENABLED`.
 * Integrates with **ParameterResource** for secure user/password injection.
-* Falls back to **default credentials** (`postgres` / `postgres`) if no parameters are provided.
+* Uses the server's credentials unless you supply overrides.
 * Fluent **extension methods** on the hosting model.
 
 ---
@@ -30,12 +30,12 @@ var db = postgres.AddDatabase("keycloakdb");
 
 // Using explicit username/password parameters
 var user = builder.AddParameter("keycloak-user");
-var pass = builder.AddParameter("keycloak-pass");
+var pass = builder.AddParameter("keycloak-pass", secret: true);
 
 var keycloak = builder.AddKeycloak("kc")
     .WithPostgres(db, user, pass);
 
-// Or rely on server parameters or default postgres/postgres
+// Or use the server credentials
 var keycloak2 = builder.AddKeycloak("kc2")
     .WithPostgres(db, xaEnabled: true);
 ```
